@@ -1,0 +1,160 @@
+ /* Metro University logo */
+
+.dashboard-header {
+    position: relative !important;
+    padding-left: 90px !important;
+}
+
+
+.dashboard-header::before {
+
+    content:"";
+
+    position:absolute;
+
+    left:15px;
+
+    top:10px;
+
+
+    width:65px;
+
+    height:65px;
+
+
+    background-image:url("file:///mnt/data/Screenshot%202026-06-24%20121905(4).png");
+
+    background-size:contain;
+
+    background-repeat:no-repeat;
+
+    background-position:center;
+
+}
+ 
+ :root{
+
+    --metro-blue:#1F2A5A;
+    --metro-gold:#C9A227;
+    --metro-bg:#F5F6FA;
+
+}
+
+
+/* Dashboard background */
+
+.dashboard{
+
+    background:var(--metro-bg)!important;
+
+}
+
+
+
+/* Sidebar */
+
+.sidenav{
+
+    background:var(--metro-blue)!important;
+
+    padding-top:110px!important;
+
+}
+
+
+
+/* Metro Logo */
+
+.sidenav:before{
+
+    content:"";
+
+    display:block;
+
+    width:180px;
+
+    height:80px;
+
+    margin:15px auto;
+
+
+    background-image:url("https://www.google.com/search/about-this-image?img=H4sIAAAAAAAA_wEXAOj_ChUIzqKSqLXmtPPxARCmpNjuzb7rjAjdzfOrFwAAAA%3D%3D&q=https:%2F%2Fwww.collegedekho.com%2Fcolleges%2Fmetro-university&ctx=iv&hl=en-IN&sa=X&ved=0CA8Qg4ILahcKEwi4h4OLqZ-VAxUAAAAAHQAAAAAQaQ.png");
+
+    background-size:contain;
+
+    background-repeat:no-repeat;
+
+    background-position:center;
+
+}
+
+
+
+/* Sidebar menu */
+
+.sidenav a{
+
+    color:white!important;
+
+}
+
+
+.sidenav a:hover{
+
+    background:var(--metro-gold)!important;
+
+    color:var(--metro-blue)!important;
+
+}
+
+
+
+/* Header */
+
+.header{
+
+    background:white!important;
+
+    border-bottom:3px solid var(--metro-gold)!important;
+
+}
+
+
+
+/* Cards */
+
+.dashboard-component{
+
+    background:white!important;
+
+    border-radius:15px!important;
+
+    border-top:5px solid var(--metro-gold)!important;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.15)!important;
+
+}
+
+
+
+/* Chart */
+
+.slice_container{
+
+    background:white!important;
+
+    border-radius:15px!important;
+
+}
+
+
+
+/* Tabs */
+
+.ant-tabs-tab-active{
+
+    color:var(--metro-gold)!important;
+
+    border-bottom:3px solid var(--metro-gold)!important;
+
+}
